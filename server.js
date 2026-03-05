@@ -14,7 +14,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://shoolbus.netlify.app"
+      "https://saigonschoolbus.netlify.app"
     ],
     credentials: true,
   })
